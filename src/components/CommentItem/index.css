@@ -1,0 +1,109 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+.comment-items {
+  list-style-type: none;
+}
+
+.comment-container {
+  display: flex;
+}
+
+.list-container {
+  background-color: #ffffff;
+  outline: auto;
+  box-shadow: #475569;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.firstLetter {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 0px;
+}
+.button-comment {
+  background: none;
+  border: none;
+}
+.button-delete {
+  background: none;
+  border: none;
+}
+
+.names-container {
+  display: flex;
+  flex-direction: row;
+}
+.name {
+  font-size: 18px;
+  font-family: 'roboto';
+  color: #1e293b;
+  font-weight: 700;
+  margin-left: 20px;
+  margin-top: 25px;
+}
+.top-list-container {
+  display: flex;
+  margin: auto;
+}
+.date {
+  font-size: 12px;
+  font-family: 'roboto';
+  color: #cbd2d9;
+  font-weight: 600;
+  margin-left: 20px;
+  margin-top: 30px;
+}
+
+.captils-letter {
+  font-size: 18px;
+  font-family: 'roboto';
+  text-align: center;
+  color: #ffffff;
+  padding-top: 5px;
+}
+
+.comment {
+  font-size: 16px;
+  font-family: 'roboto';
+  color: #475569;
+  font-weight: 800;
+  margin-left: 25px;
+}
+.button-container {
+  display: flex;
+  justify-content: space-between;
+}
+.sepretor-items {
+  width: 80vh;
+}
+.button-liked {
+  color: #0b69ff;
+}
